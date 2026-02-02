@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog Preview Card</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-yellow-400 min-h-screen flex items-center justify-center">
+
+  <article
+    class="bg-white w-[320px] rounded-xl border border-black shadow-[8px_8px_0_0_#000] p-5 transition-transform duration-200 hover:-translate-y-1">
+
+    <img
+      src="./images/illustration-article.svg"
+      alt="Blog illustration"
+      class="rounded-lg mb-4"
+    />
+
+    <span
+      class="inline-block bg-yellow-400 text-black text-sm font-bold px-3 py-1 rounded mb-3"
+    >
+      Learning
+    </span>
+
+    <p class="text-sm text-black mb-2">
+      Published 21 Dec 2023
+    </p>
+
+    <h2
+      tabindex="0"
+      class="font-extrabold text-xl mb-3 cursor-pointer hover:text-yellow-400 focus:text-yellow-400 focus:outline-none">
+      HTML & CSS foundations
+    </h2>
+
+    <p class="text-gray-600 text-sm mb-5 leading-relaxed">
+      These languages are the backbone of every website, defining structure,
+      content, and presentation.
+    </p>
+
+    <div class="flex items-center gap-3">
+      <img
+        src="./images/image-avatar.webp"
+        alt="Author"
+        class="w-8 h-8 rounded-full"
+      />
+      <span class="font-bold text-sm">Greg Hooper</span>
+    </div>
+  </article>
+
+</body>
+</html>

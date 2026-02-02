@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Space Tourism | Home</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Barlow+Condensed:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            bellefair: ['Bellefair', 'serif'],
+            barlow: ['Barlow Condensed', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+
+<body
+  class="min-h-screen text-white font-barlow
+         bg-no-repeat bg-cover bg-right
+         bg-[url('assets/home/background-home-mobile.jpg')]
+         md:bg-[url('assets/home/background-home-desktop.jpg')]"
+>
+
+<!-- HEADER -->
+<header class="flex items-center justify-between px-8 py-6 md:px-14 relative z-50">
+
+  <img src="assets/shared/logo.svg" alt="logo" class="w-10">
+
+  <!-- DESKTOP NAV -->
+  <nav class="hidden md:flex gap-12 uppercase text-sm tracking-[0.2em]
+              bg-white/5 px-16 py-6 backdrop-blur-md">
+    <a href="index.html" data-page="index.html" class="nav-link pb-2">
+      <span class="font-bold mr-2">00</span> Home
+    </a>
+    <a href="destination-moon.html" data-page="destination-moon.html" class="nav-link pb-2">
+      <span class="font-bold mr-2">01</span> Destination
+    </a>
+    <a href="crew-douglas.html" data-page="crew-douglas.html" class="nav-link pb-2">
+      <span class="font-bold mr-2">02</span> Crew
+    </a>
+    <a href="technology-1.html" data-page="technology-1.html" class="nav-link pb-2">
+      <span class="font-bold mr-2">03</span> Technology
+    </a>
+  </nav>
+
+  <!-- HAMBURGER -->
+  <button id="menuBtn" class="md:hidden">
+    <img src="assets/shared/icon-hamburger.svg" alt="menu" class="w-6">
+  </button>
+
+</header>
+
+<!-- MOBILE MENU -->
+<div id="mobileMenu"
+     class="fixed inset-0 bg-black text-white hidden z-[999]">
+
+  <!-- TOP BAR -->
+  <div class="flex justify-between items-center px-8 py-6">
+    <img src="assets/shared/logo.svg" alt="logo" class="w-10">
+
+    <button id="closeBtn">
+      <img src="assets/shared/icon-close.svg" alt="close" class="w-6">
+    </button>
+  </div>
+
+  <!-- LINKS -->
+  <nav class="mt-24 px-8 space-y-8 uppercase text-2xl tracking-widest">
+    <a href="index.html" data-page="index.html" class="nav-link block">
+      <span class="inline-block pb-2">
+        <span class="font-bold mr-4">00</span> Home
+      </span>
+    </a>
+    <a href="destination-moon.html" data-page="destination-moon.html" class="nav-link block">
+      <span class="inline-block pb-2">
+        <span class="font-bold mr-4">01</span> Destination
+      </span>
+    </a>
+    <a href="crew-douglas.html" data-page="crew-douglas.html" class="nav-link block">
+      <span class="inline-block pb-2">
+        <span class="font-bold mr-4">02</span> Crew
+      </span>
+    </a>
+    <a href="technology-1.html" data-page="technology-1.html" class="nav-link block">
+      <span class="inline-block pb-2">
+        <span class="font-bold mr-4">03</span> Technology
+      </span>
+    </a>
+  </nav>
+
+</div>
+
+<!-- MAIN -->
+<main class="max-w-7xl mx-auto px-8 md:px-14
+             flex flex-col md:flex-row
+             items-center md:items-end
+             justify-between
+             mt-20 md:mt-40">
+
+  <div class="max-w-xl text-center md:text-left">
+    <p class="uppercase tracking-[0.3em] text-gray-400 mb-6">
+      So, you want to travel to
+    </p>
+
+    <h1 class="font-bellefair text-7xl md:text-9xl mb-8">
+      SPACE
+    </h1>
+
+    <p class="text-gray-300 leading-7 text-base md:text-lg">
+      Let’s face it; if you want to go to space, you might as well genuinely go to
+      outer space and not hover kind of on the edge of it.
+    </p>
+  </div>
+
+  <div class="mt-20 md:mt-0">
+    <a href="destination-moon.html"
+       class="flex items-center justify-center
+              w-40 h-40 md:w-56 md:h-56
+              rounded-full bg-white text-black
+              font-bellefair text-xl tracking-[0.15em]
+              hover:scale-105 transition">
+      EXPLORE
+    </a>
+  </div>
+
+</main>
+
+<!-- SCRIPT -->
+<script>
+  const menuBtn = document.getElementById('menuBtn');
+  const closeBtn = document.getElementById('closeBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+
+  // open menu
+  menuBtn.onclick = () => {
+    mobileMenu.classList.remove('hidden');
+    menuBtn.classList.add('hidden');
+  };
+
+  // close menu
+  closeBtn.onclick = () => {
+    mobileMenu.classList.add('hidden');
+    menuBtn.classList.remove('hidden');
+  };
+
+  // ACTIVE LINK HIGHLIGHT
+  const currentPage = location.pathname.split('/').pop() || 'index.html';
+
+  document.querySelectorAll('.nav-link').forEach(link => {
+    if (link.dataset.page === currentPage) {
+      const span = link.querySelector('span');
+      span.classList.add('border-b-2', 'border-white');
+    }
+  });
+</script>
+
+</body>
+</html>

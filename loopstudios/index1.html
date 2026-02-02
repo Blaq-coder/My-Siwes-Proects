@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Loopstudios</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            josefin: ['Josefin Sans', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+
+<body class="font-josefin text-gray-900">
+
+<header class="absolute top-0 left-0 w-full z-50">
+  <div class="max-w-6xl mx-auto px-6 py-8 flex justify-between items-center text-white">
+    <h1 class="text-2xl font-semibold">loopstudios</h1>
+
+    <nav class="hidden md:flex space-x-8 uppercase text-sm">
+      <a href="#" class="hover:border-b">About</a>
+      <a href="#" class="hover:border-b">Careers</a>
+      <a href="#" class="hover:border-b">Events</a>
+      <a href="#" class="hover:border-b">Products</a>
+      <a href="#" class="hover:border-b">Support</a>
+    </nav>
+
+    <div class="md:hidden text-2xl">
+      <i class="fas fa-bars"></i>
+    </div>
+  </div>
+</header>
+
+<section
+  class="
+    relative h-screen bg-center bg-cover
+    bg-[url('mobile/image-hero.jpg')]
+    md:bg-[url('desktop/image-hero.jpg')]
+  "
+>
+  <div class="absolute inset-0 bg-black/40"></div>
+
+  <div class="relative max-w-6xl mx-auto px-6 h-full flex items-center">
+    <div class="border-2 border-white p-6 md:p-8 max-w-md md:max-w-lg">
+      <h2 class="text-white text-3xl md:text-6xl uppercase leading-tight">
+        Immersive <br>
+        Experiences <br>
+        That Deliver
+      </h2>
+    </div>
+  </div>
+</section>
+
+<section class="max-w-6xl mx-auto px-6 py-24 grid md:grid-cols-2 gap-12 items-center">
+
+  <img
+    src="desktop/image-interactive.jpg"
+    alt="Interactive VR"
+    class="hidden md:block w-full"
+  >
+
+  <img
+    src="mobile/image-interactive.jpg"
+    alt="Interactive VR"
+    class="md:hidden w-full"
+  >
+
+  <div class="bg-white p-8 md:p-10 md:-ml-24 text-center md:text-left">
+    <h3 class="text-3xl uppercase mb-6">
+      The Leader in <br> Interactive VR
+    </h3>
+    <p class="text-gray-500 leading-relaxed">
+      Founded in 2011, Loopstudios has been producing world-class virtual
+      reality projects for some of the best companies around the globe.
+      Our award-winning creations have transformed businesses through
+      digital experiences that bind to their brand.
+    </p>
+  </div>
+</section>
+
+<section class="max-w-6xl mx-auto px-6 pb-24">
+
+  <div class="flex flex-col md:flex-row justify-between items-center mb-10 gap-6">
+    <h3 class="text-3xl uppercase">Our Creations</h3>
+  </div>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+
+    <div class="relative group">
+      <img src="mobile/image-deep-earth.jpg" class="md:hidden w-full">
+      <img src="desktop/image-deep-earth.jpg" class="hidden md:block w-full">
+      <div class="absolute inset-0 bg-black/40 group-hover:bg-black/60 transition"></div>
+      <h4 class="absolute bottom-6 left-6 text-white text-xl uppercase">
+        Deep <br> Earth
+      </h4>
+    </div>
+
+    <div class="relative group">
+      <img src="mobile/image-night-arcade.jpg" class="md:hidden w-full">
+      <img src="desktop/image-night-arcade.jpg" class="hidden md:block w-full">
+      <div class="absolute inset-0 bg-black/40 group-hover:bg-black/60 transition"></div>
+      <h4 class="absolute bottom-6 left-6 text-white text-xl uppercase">
+        Night <br> Arcade
+      </h4>
+    </div>
+
+    <div class="relative group">
+      <img src="mobile/image-soccer-team.jpg" class="md:hidden w-full">
+      <img src="desktop/image-soccer-team.jpg" class="hidden md:block w-full">
+      <div class="absolute inset-0 bg-black/40 group-hover:bg-black/60 transition"></div>
+      <h4 class="absolute bottom-6 left-6 text-white text-xl uppercase">
+        Soccer <br> Team VR
+      </h4>
+    </div>
+
+    <div class="relative group">
+      <img src="mobile/image-grid.jpg" class="md:hidden w-full">
+      <img src="desktop/image-grid.jpg" class="hidden md:block w-full">
+      <div class="absolute inset-0 bg-black/40 group-hover:bg-black/60 transition"></div>
+      <h4 class="absolute bottom-6 left-6 text-white text-xl uppercase">
+        The <br> Grid
+      </h4>
+    </div>
+
+    <div class="relative group">
+      <img src="mobile/image-from-above.jpg" class="md:hidden w-full">
+      <img src="desktop/image-from-above.jpg" class="hidden md:block w-full">
+      <div class="absolute inset-0 bg-black/40 group-hover:bg-black/60 transition"></div>
+      <h4 class="absolute bottom-6 left-6 text-white text-xl uppercase">
+        From Up <br> Above VR
+      </h4>
+    </div>
+
+    <div class="relative group">
+      <img src="mobile/image-pocket-borealis.jpg" class="md:hidden w-full">
+      <img src="desktop/image-pocket-borealis.jpg" class="hidden md:block w-full">
+      <div class="absolute inset-0 bg-black/40 group-hover:bg-black/60 transition"></div>
+      <h4 class="absolute bottom-6 left-6 text-white text-xl uppercase">
+        Pocket <br> Borealis
+      </h4>
+    </div>
+
+    <div class="relative group">
+      <img src="mobile/image-curiosity.jpg" class="md:hidden w-full">
+      <img src="desktop/image-curiosity.jpg" class="hidden md:block w-full">
+      <div class="absolute inset-0 bg-black/40 group-hover:bg-black/60 transition"></div>
+      <h4 class="absolute bottom-6 left-6 text-white text-xl uppercase">
+        The <br> Curiosity
+      </h4>
+    </div>
+
+    <div class="relative group">
+      <img src="mobile/image-fisheye.jpg" class="md:hidden w-full">
+      <img src="desktop/image-fisheye.jpg" class="hidden md:block w-full">
+      <div class="absolute inset-0 bg-black/40 group-hover:bg-black/60 transition"></div>
+      <h4 class="absolute bottom-6 left-6 text-white text-xl uppercase">
+        Make it <br> Fisheye
+      </h4>
+    </div>
+
+  </div>
+
+  <div class="flex justify-center md:justify-end mt-8">
+    <button class="border px-6 py-2 uppercase text-sm hover:bg-black hover:text-white transition">
+      See All
+    </button>
+  </div>
+</section>
+
+<footer class="bg-black text-white">
+  <div class="max-w-6xl mx-auto px-6 py-10">
+
+    <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+      <h2 class="text-2xl font-semibold">loopstudios</h2>
+
+      <div class="flex space-x-4 text-xl">
+        <a href="#" class="hover:opacity-70"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="hover:opacity-70"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="hover:opacity-70"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="hover:opacity-70"><i class="fab fa-pinterest"></i></a>
+      </div>
+    </div>
+
+    <div class="mt-8 flex flex-col md:flex-row justify-between items-center gap-6 text-sm text-gray-400">
+      <nav class="flex flex-col md:flex-row gap-4 md:gap-6">
+        <a href="#" class="hover:text-white">About</a>
+        <a href="#" class="hover:text-white">Careers</a>
+        <a href="#" class="hover:text-white">Events</a>
+        <a href="#" class="hover:text-white">Products</a>
+        <a href="#" class="hover:text-white">Support</a>
+      </nav>
+
+      <p>© 2026 Loopstudios. All rights reserved.</p>
+    </div>
+
+  </div>
+</footer>
+
+</body>
+</html>
